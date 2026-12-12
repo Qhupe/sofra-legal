@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Sofra — Gizlilik Politikası / Privacy Policy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Sofra gizlilik politikası, KVKK aydınlatma metni ve hesap silme. Sofra privacy policy and account deletion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fffcf9;
+    --surface: #ffffff;
+    --ink: #1f1a17;
+    --muted: #6b635c;
+    --accent: #c2410c;
+    --accent-ink: #ffffff;
+    --accent-2: #23744a;
+    --accent-2-ink: #ffffff;
+    --border: #f1e6de;
+    --chip-bg: #ffe7de;
+    --rule: #efe2d8;
+
+    color-scheme: light;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17120f;
+      --surface: #221b17;
+      --ink: #f5efea;
+      --muted: #b3a89f;
+      --accent: #ff8a65;
+      --accent-ink: #1f1a17;
+      --accent-2: #7dcb9c;
+      --accent-2-ink: #0f2a1c;
+      --border: #3a2e27;
+      --chip-bg: #3a241a;
+      --rule: #3a2e27;
+      color-scheme: dark;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #17120f;
+    --surface: #221b17;
+    --ink: #f5efea;
+    --muted: #b3a89f;
+    --accent: #ff8a65;
+    --accent-ink: #1f1a17;
+    --accent-2: #7dcb9c;
+    --accent-2-ink: #0f2a1c;
+    --border: #3a2e27;
+    --chip-bg: #3a241a;
+    --rule: #3a2e27;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding-inline: 20px;
+    padding-block: 40px 64px;
+  }
+
+  /* header */
+  .brand-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand svg { width: 40px; height: 40px; flex-shrink: 0; }
+  .brand-text .name {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: -0.01em;
+    line-height: 1.1;
+  }
+  .brand-text .tag {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .lang-toggle {
+    display: inline-flex;
+    background: var(--chip-bg);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 3px;
+    gap: 2px;
+  }
+  .lang-toggle button {
+    appearance: none;
+    border: none;
+    background: transparent;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--muted);
+    padding: 7px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .lang-toggle button.active {
+    background: var(--accent-2);
+    color: var(--accent-2-ink);
+  }
+  .lang-toggle button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  h1 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 800;
+    font-size: clamp(28px, 6vw, 38px);
+    letter-spacing: -0.02em;
+    line-height: 1.08;
+    text-wrap: balance;
+    margin: 8px 0 10px;
+  }
+  .lede {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 46ch;
+    margin: 0 0 20px;
+  }
+
+  .meta-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+    color: var(--muted);
+    background: var(--chip-bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 6px 12px;
+    margin-bottom: 36px;
+  }
+  .meta-chip .dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--accent-2);
+    flex-shrink: 0;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 8px clamp(20px, 5vw, 40px) 12px;
+  }
+
+  section.clause {
+    padding-block: 26px;
+    border-top: 1px solid var(--rule);
+  }
+  section.clause:first-child { border-top: none; }
+
+  .eyebrow {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 8px;
+  }
+  .clause h2 {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 700;
+    font-size: 19px;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+    margin: 0 0 10px;
+  }
+  .clause p, .clause li {
+    font-size: 15.5px;
+    line-height: 1.7;
+    color: var(--ink);
+    max-width: 65ch;
+    margin: 0 0 10px;
+  }
+  .clause p:last-child, .clause li:last-child { margin-bottom: 0; }
+  .clause ul {
+    margin: 0;
+    padding-left: 1.15em;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .clause li::marker { color: var(--accent-2); }
+  .clause strong { font-weight: 600; }
+
+  footer {
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11.5px;
+    color: var(--muted);
+    letter-spacing: 0.02em;
+  }
+
+  [lang-block] { display: none; }
+  a { color: var(--accent); }
+  .clause ul + p { margin-top: 14px; }
+  [lang-block].active { display: block; }
+
+  @media (max-width: 460px) {
+    .card { border-radius: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="brand-row">
+    <div class="brand">
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sofra"><circle cx="20" cy="20" r="20" fill="#E2552B"/><path d="M10 21h20a10 10 0 0 1-20 0z" fill="#fff"/><path d="M15 17c0-2 2-2 2-4M20 17c0-2 2-2 2-4M25 17c0-2 2-2 2-4" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <div class="brand-text">
+        <div class="name">Sofra</div>
+        <div class="tag" id="tag">Gizlilik ve KVKK</div>
+      </div>
+    </div>
+    <div class="lang-toggle" role="tablist" aria-label="Language">
+      <button id="btn-tr" class="active" role="tab" aria-selected="true">Türkçe</button>
+      <button id="btn-en" role="tab" aria-selected="false">English</button>
+    </div>
+  </div>
+
+  <div lang-block id="block-tr" class="active">
+    <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
+    <p class="lede">Sofra&#x27;da rezervasyon yaparken hangi bilgilerinin işlendiğini, neden işlendiğini ve hakların neler olduğunu burada bulabilirsin.</p>
+    <div class="meta-chip"><span class="dot"></span>Son güncelleme — 12 Aralık 2026</div>
+    <div class="card">
+      <section class="clause">
+        <h2>Veri sorumlusu</h2>
+        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında veri sorumlusu KoparMobApp&#x27;tir. İletişim: <a href="mailto:kopar.mobapp@gmail.com">kopar.mobapp@gmail.com</a>.</p>
+      </section>
+      <section class="clause">
+        <h2>Hangi verileri işliyoruz?</h2>
+        <ul><li>Kimlik ve iletişim: ad soyad, e-posta, telefon.</li><li>Rezervasyon: restoran, tarih, saat, kişi sayısı, masa, notlar, ön sipariş, hesap tutarı ve ödeme durumu. Uygulama ödeme almaz, kart bilgisi toplamaz.</li><li>Yorum ve puanlar: puanın, yorumun ve adın; restoran sayfasında herkese açık görünür.</li><li>Şikayetler: bir restoranı bildirdiğinde seçtiğin gerekçe ve açıklama; yalnızca yöneticiler görür.</li><li>Restoran sahipleri ve çalışanları: işletme bilgileri, adres ve konum, fotoğraflar, menü, çalışan e-posta adresleri, hesap ve ciro kayıtları.</li><li>Konum: yalnızca izin verirsen, yakındaki restoranları sıralamak için cihazında kullanılır; sunucuya gönderilmez.</li><li>Kullanım istatistikleri ve hata raporları: hangi ekranların kullanıldığı gibi olaylar (Firebase Analytics) ve uygulama çöktüğünde teknik hata raporları (Firebase Crashlytics). Bunlar adını, telefonunu veya notlarını içermez; hesap kimliğinle ilişkilendirilebilir.</li></ul>
+        <p>Veriler, uygulamaya kendi girdiğin bilgilerden ve uygulamayı kullanırken otomatik olarak elektronik ortamda toplanır.</p>
+      </section>
+      <section class="clause">
+        <h2>Hangi amaçla ve hangi hukuki sebeple?</h2>
+        <ul><li>Hesabını açmak, rezervasyonunu restorana iletmek ve yönetmek: sözleşmenin kurulması ve ifası (KVKK md. 5/2-c).</li><li>Restoranın hesap ve vergi kayıtları: hukuki yükümlülük (md. 5/2-ç).</li><li>Yorumlar, şikayetler ve moderasyon, hizmetin güvenliği, kötüye kullanımın önlenmesi ve uygulamanın iyileştirilmesi: meşru menfaat (md. 5/2-f).</li></ul>
+      </section>
+      <section class="clause">
+        <h2>Kimlerle paylaşıyoruz?</h2>
+        <ul><li>Rezervasyon yaptığın restoran ve çalışanları: adını, telefonunu ve rezervasyon ayrıntılarını görür.</li><li>Google (Firebase Authentication, Firestore, Storage, Analytics, Crashlytics): verileri bizim adımıza saklayan ve işleyen hizmet sağlayıcı. Sunucular yurt dışında bulunabilir; aktarım KVKK md. 9&#x27;da öngörülen güvenceler çerçevesinde yapılır.</li><li>Kanunen zorunlu olduğunda yetkili kamu kurum ve kuruluşları.</li></ul>
+        <p>Verilerini satmıyoruz ve reklam amacıyla paylaşmıyoruz.</p>
+      </section>
+      <section class="clause">
+        <h2>Ne kadar saklıyoruz?</h2>
+        <ul><li>Hesap bilgileri: hesabın açık olduğu sürece.</li><li>Geçmiş rezervasyon ve hesap kayıtları: restoranın yasal saklama yükümlülükleri süresince.</li><li>Hata raporları ve kullanım istatistikleri: Google&#x27;ın saklama sürelerine göre (Crashlytics 90 gün, Analytics en fazla 14 ay).</li></ul>
+        <p>Süre dolduğunda veriler silinir veya anonim hale getirilir.</p>
+      </section>
+      <section class="clause" id="hesap-silme">
+        <h2>Hesabını silme</h2>
+        <p>Ayarlar &gt; Hesabımı sil ile hesabını istediğin an silebilirsin. Hesabın ve profil bilgilerin silinir, ileri tarihli rezervasyonların iptal edilir, yorumlarındaki adın kaldırılır. Geçmiş rezervasyon kayıtları yukarıdaki yasal süre boyunca restoranda kalır.</p>
+        <p>Uygulamaya erişemiyorsan veya restoranı olan bir işletme hesabını silmek istiyorsan, hesabına kayıtlı e-posta adresinden <a href="mailto:kopar.mobapp@gmail.com">kopar.mobapp@gmail.com</a> adresine yaz; talebin en geç 30 gün içinde sonuçlandırılır.</p>
+      </section>
+      <section class="clause">
+        <h2>Güvenlik</h2>
+        <p>Veriler aktarım sırasında şifrelenir. Erişim kuralları sayesinde her kullanıcı yalnızca yetkili olduğu verileri görebilir; restoran yalnızca kendi rezervasyonlarını görür.</p>
+      </section>
+      <section class="clause">
+        <h2>Çocuklar</h2>
+        <p>Sofra 13 yaşından küçüklere yönelik değildir ve onlardan bilerek veri toplamayız.</p>
+      </section>
+      <section class="clause">
+        <h2>KVKK md. 11 kapsamındaki hakların</h2>
+        <p>Kişisel verilerinin işlenip işlenmediğini öğrenme ve bilgi talep etme; işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme; aktarıldığı üçüncü kişileri bilme; eksik veya yanlış işlenmişse düzeltilmesini, şartları oluşmuşsa silinmesini veya yok edilmesini ve bu işlemlerin aktarılan kişilere bildirilmesini isteme; yalnızca otomatik sistemlerle analiz edilmesi sonucu aleyhine bir sonuç çıkmasına itiraz etme; kanuna aykırı işleme nedeniyle zarara uğrarsan zararın giderilmesini talep etme.</p>
+        <p>Başvurunu kayıtlı e-posta adresinden <a href="mailto:kopar.mobapp@gmail.com">kopar.mobapp@gmail.com</a> adresine gönderebilirsin. Başvurular en geç 30 gün içinde ücretsiz yanıtlanır. Yanıt alamazsan veya yanıtı yeterli bulmazsan Kişisel Verileri Koruma Kurulu&#x27;na şikayette bulunabilirsin.</p>
+      </section>
+      <section class="clause">
+        <h2>Değişiklikler</h2>
+        <p>Bu metin güncellenebilir. Güncel sürüm her zaman uygulamada ve <a href="https://qhupe.github.io/sofra-legal/">qhupe.github.io/sofra-legal</a> adresinde yer alır.</p>
+      </section>
+    </div>
+  </div>
+
+  <div lang-block id="block-en">
+    <h1>Privacy Policy and KVKK Notice</h1>
+    <p class="lede">What Sofra processes when you book a table, why, and the rights you have over it.</p>
+    <div class="meta-chip"><span class="dot"></span>Last updated — 12 December 2026</div>
+    <div class="card">
+      <section class="clause">
+        <h2>Data controller</h2>
+        <p>Under Turkish Personal Data Protection Law No. 6698 (KVKK), the data controller is KoparMobApp. Contact: <a href="mailto:kopar.mobapp@gmail.com">kopar.mobapp@gmail.com</a>.</p>
+      </section>
+      <section class="clause">
+        <h2>What data we process</h2>
+        <ul><li>Identity and contact: full name, email, phone.</li><li>Bookings: restaurant, date, time, party size, table, notes, pre-orders, bill amount and payment status. The app takes no payments and collects no card details.</li><li>Reviews and ratings: your rating, comment and name, shown publicly on the restaurant page.</li><li>Reports: the reason and details you give when reporting a restaurant; only administrators see them.</li><li>Restaurant owners and staff: business details, address and location, photos, menu, staff email addresses, billing and revenue records.</li><li>Location: only if you allow it, used on your device to sort nearby restaurants; never sent to our servers.</li><li>Usage statistics and crash reports: events such as which screens are used (Firebase Analytics) and technical crash reports (Firebase Crashlytics). They do not include your name, phone or notes, but may be linked to your account ID.</li></ul>
+        <p>Data is collected electronically from what you enter in the app and automatically while you use it.</p>
+      </section>
+      <section class="clause">
+        <h2>Why we process it and on what legal basis</h2>
+        <ul><li>Creating your account and passing your booking to the restaurant and managing it: performance of a contract (KVKK Art. 5/2-c).</li><li>The restaurant&#x27;s billing and tax records: legal obligation (Art. 5/2-ç).</li><li>Reviews, reports and moderation, service security, abuse prevention and improving the app: legitimate interest (Art. 5/2-f).</li></ul>
+      </section>
+      <section class="clause">
+        <h2>Who we share it with</h2>
+        <ul><li>The restaurant you book and its staff see your name, phone and booking details.</li><li>Google (Firebase Authentication, Firestore, Storage, Analytics, Crashlytics) stores and processes data on our behalf. Servers may be outside Türkiye; transfers are made under the safeguards set out in KVKK Art. 9.</li><li>Public authorities, where required by law.</li></ul>
+        <p>We do not sell your data or share it for advertising.</p>
+      </section>
+      <section class="clause">
+        <h2>How long we keep it</h2>
+        <ul><li>Account data: while your account is open.</li><li>Past bookings and billing records: for the restaurant&#x27;s statutory retention periods.</li><li>Crash reports and usage statistics: per Google&#x27;s retention periods (Crashlytics 90 days, Analytics up to 14 months).</li></ul>
+        <p>When a period ends, data is deleted or anonymised.</p>
+      </section>
+      <section class="clause" id="account-deletion">
+        <h2>Deleting your account</h2>
+        <p>You can delete your account at any time in Settings &gt; Delete my account. Your account and profile are deleted, upcoming bookings are cancelled and your name is removed from your reviews. Past booking records stay with the restaurant for the statutory period above.</p>
+        <p>If you cannot access the app, or want to delete a business account that still has restaurants, email <a href="mailto:kopar.mobapp@gmail.com">kopar.mobapp@gmail.com</a> from the address registered to your account; we complete requests within 30 days.</p>
+      </section>
+      <section class="clause">
+        <h2>Security</h2>
+        <p>Data is encrypted in transit. Access rules ensure each user only sees data they are authorised for; a restaurant only sees its own bookings.</p>
+      </section>
+      <section class="clause">
+        <h2>Children</h2>
+        <p>Sofra is not directed at children under 13, and we do not knowingly collect their data.</p>
+      </section>
+      <section class="clause">
+        <h2>Your rights under KVKK Art. 11</h2>
+        <p>To learn whether your personal data is processed and request information about it; to learn the purpose of processing and whether data is used accordingly; to know the third parties it is transferred to; to have incomplete or inaccurate data corrected and, where conditions are met, deleted or destroyed, and to have these actions notified to recipients; to object to a result against you arising solely from automated analysis; and to claim compensation for damage caused by unlawful processing.</p>
+        <p>Send requests from your registered email address to <a href="mailto:kopar.mobapp@gmail.com">kopar.mobapp@gmail.com</a>. We answer free of charge within 30 days. If you get no answer or find it insufficient, you may complain to the Turkish Personal Data Protection Board.</p>
+      </section>
+      <section class="clause">
+        <h2>Changes</h2>
+        <p>This notice may be updated. The current version is always in the app and at <a href="https://qhupe.github.io/sofra-legal/">qhupe.github.io/sofra-legal</a>.</p>
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    <span>© 2026 KoparMobApp</span>
+    <span><a href="mailto:kopar.mobapp@gmail.com">kopar.mobapp@gmail.com</a></span>
+  </footer>
+</div>
+<script>
+  (function () {
+    var tags = { tr: 'Gizlilik ve KVKK', en: 'Privacy &amp; Data' };
+    function setLang(lang) {
+      ['tr', 'en'].forEach(function (l) {
+        var on = l === lang;
+        document.getElementById('block-' + l).classList.toggle('active', on);
+        var b = document.getElementById('btn-' + l);
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-selected', String(on));
+      });
+      document.documentElement.lang = lang;
+      document.getElementById('tag').innerHTML = tags[lang];
+      try { localStorage.setItem('sofra-privacy-lang', lang); } catch (e) {}
+    }
+    document.getElementById('btn-tr').addEventListener('click', function () { setLang('tr'); });
+    document.getElementById('btn-en').addEventListener('click', function () { setLang('en'); });
+    var saved = null;
+    try { saved = localStorage.getItem('sofra-privacy-lang'); } catch (e) {}
+    var hash = location.hash.replace('#', '');
+    if (hash === 'account-deletion' || hash === 'en') saved = 'en';
+    if (hash === 'hesap-silme' || hash === 'tr') saved = 'tr';
+    if (!saved && (navigator.language || '').toLowerCase().indexOf('tr') !== 0) saved = 'en';
+    if (saved === 'en') setLang('en');
+    if (hash) { var el = document.getElementById(hash); if (el) el.scrollIntoView(); }
+  })();
+</script>
+</body>
+</html>
